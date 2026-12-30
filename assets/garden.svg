@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 170" shape-rendering="crispEdges">
+<defs>
+<g id="tree" stroke="#841548" stroke-width="2">
+<path fill="#cf8369" d="M37 100V69L24 56h10l8 8 10-10h7L46 70v30z"/>
+<path fill="#ff80b9" d="M5 58V37h6V22h9V11h10V5h22v6h10v11h9v13h7v23h-6v7H54v-4H40v6H22v-4H11v-5z"/>
+<path fill="#ffb6d6" stroke="none" d="M6 50V38h6V23h9V12h10V6h20v6h10v11h7v16h-7v6H49v-6H38v8H22v-5h-8v8z"/>
+<path fill="#fff1f6" stroke="none" d="M18 29h5v-7h7v-5h8v5h-6v5h-8v6h-6zM47 27h5v5h-5zM29 50h4v4h-4z"/>
+</g>
+<pattern id="soil" width="20" height="16" patternUnits="userSpaceOnUse"><path fill="#ffa1c9" d="M0 0h20v16H0z"/><path fill="#f278a8" d="M3 4h6v3H3zM13 12h4v4h-4z"/></pattern>
+</defs>
+<use href="#tree" x="-8" y="12"/><use href="#tree" transform="translate(65 72) scale(.58)"/>
+<path stroke="#841548" stroke-width="2" fill="url(#soil)" d="M-5 108h77v12h41v20h23v14h10v20H-5z"/>
+<path fill="#ffd6e8" d="M0 109h71v12h41v8H83v5h-7v-5h-6v-12H42v6h-7v-6H20v4h-8v-4H0zM114 141h21v6h-21z"/>
+<path fill="#ef3d91" d="M84 44h5v3h4v-3h5v7h-3v3h-3v3h-3v-3h-3v-3h-2zM122 86h3v2h2v-2h3v4h-2v2h-4v-2h-2z"/>
+</svg>
